@@ -1,0 +1,4 @@
+what is soft engineering
+
+Soft engineering refers to approaches and techniques used in systems engineering, software development, and project management that prioritize 
+flexibility, adaptability, and human-centered design.
